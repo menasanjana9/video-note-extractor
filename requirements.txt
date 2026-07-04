@@ -1,0 +1,5 @@
+streamlit==1.38.0
+yt-dlp==2024.10.7
+openai-whisper==20231117
+anthropic==0.34.2
+python-dotenv==1.0.1

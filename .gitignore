@@ -1,0 +1,16 @@
+# Environment variables (NEVER commit real API keys)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+
+# Temp audio files
+*.mp3
+*.wav
+*.mp4
